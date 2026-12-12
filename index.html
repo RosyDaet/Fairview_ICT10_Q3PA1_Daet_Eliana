@@ -6,6 +6,48 @@
     <title>Document</title>
 </head>
 <body>
-    
+     <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+            background: white;
+        }
+
+        .container {
+            max-width: 350px;
+            margin: auto;
+        }
+
+        input, button {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>School Canteen Calculator</h2>
+
+    <label>Price of one item:</label>
+    <input type="text" id="price" placeholder="Enter price">
+
+    <label>Quantity:</label>
+    <input type="text" id="quantity" placeholder="Enter quantity">
+
+    <button py-click="calculate">Calculate Total</button>
+
+    <p id="result"></p>
 </body>
 </html>
